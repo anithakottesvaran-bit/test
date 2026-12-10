@@ -1,0 +1,90 @@
+1. palindrom
+
+text = input("Enter a string: ") 
+reversed_text = "" 
+for ch in text:
+ reversed_text = ch + reversed_text
+    if text == reversed_text:
+print("It is a palindrome")  
+else:
+ print("It is not a palindrome") 
+
+2. reverse a string
+ 
+text=input ("enter a string ")
+input=( enter a value ) 
+reverse=" "
+for in range 
+print("I like pink")
+print (i like pink")
+
+3.last unique (non repeated numbers)
+
+ numbers [1,2,3,4,3,5,6,2]
+last unique=none
+for in item in numbers
+count=0
+if count==others
+count=count+1
+if count=1
+last unique =item
+if last unique== item
+print(" non repeated numbers")
+
+4. remove duplicate element from list
+
+numbers[1,2,3,5,6,5,3,4]
+result[]
+for item in numbers;
+found=false
+for are in result:
+if are== result:
+result=result+[item]
+print["original list",numbers]
+print["without duplicate";,result]
+
+5. frequency of each character in string
+
+text=input["enter a string"]
+frequency{}
+for char in string
+for ch in text:
+ if ch in frequency: 
+frequency[ch] = frequency[ch] + 1 
+else: 
+frequency[ch] = 1
+for ch in frequency:
+print(ch, ":", frequency[ch])
+
+6. multiplication of 2 numbers
+
+number = int(input("Enter a number: "))
+for i in range(1, 11): 
+print(number, "x", i, "=", number * i)
+  
+7.common elements from string
+
+
+list1 = [1, 2, 3, 4, 5]
+ list2 = [4, 5, 6, 7, 8]
+ common = [] for a in list1: 
+   for b in list2:      
+  if a == b:           
+ already_added = False         
+   for c in common:               
+ if c == a:                   
+ already_added = True            
+if already_added == False:                
+common = common + [a] 
+print("Common elements:", common)
+
+
+
+
+
+
+
+
+
+
+
